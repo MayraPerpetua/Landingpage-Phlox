@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHLOX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet" />
+</head>
+<style>
+    html,
+    body {
+        height: 100%;
+        font-family: "Roboto";
+        background-color: rgb(234, 234, 234);
+    }
+
+    .cabecalho {
+        display: flex;
+        justify-content: flex-start;
+        padding: 12px 20px;
+    }
+
+    .cabecalho .logo {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .botoes {
+        margin-left: 80px;
+        justify-content: space-around;
+        text-decoration: none;
+    }
+
+    .botao {
+        background: transparent;
+        padding: 8px 14px;
+        font-size: 16px;
+        text-decoration: none;
+        color: #111;
+    }
+
+    .botao:hover {
+        color: #1a56ff;
+    }
+
+    .background-img {
+        background-image: url(https://demo.phlox.pro/app-landing-2/wp-content/uploads/sites/212/2020/08/Device-1.png);
+        background-repeat: no-repeat;
+        background-position: center, right center;
+        background-size: 50%;
+    }
+
+    .subtitle {
+        color: #1a56ff;
+        font-weight: 300;
+    }
+
+    .home {
+        display: flex;
+        justify-content: space-between;
+        background-image: url(https://demo.phlox.pro/app-landing-2/wp-content/uploads/sites/212/2020/08/Device-1.png);
+        background-repeat: no-repeat;
+        background-position: right, right center;
+        background-size: 80%;
+        width: 100%;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    .information {
+        margin-left: 30px;
+        margin-top: 100px;
+        width: 50%;
+    }
+
+    .information .title {
+        font-size: 60px;
+    }
+
+    .primary {
+        background-color: #1a56ff;
+        color: white;
+        border-radius: 7px;
+        text-decoration: none;
+        padding: 15px 30px;
+    }
+
+    .primary:hover {
+        background-color: rgb(5, 5, 116);
+    }
+
+    .botoes_home {
+        margin-top: 100px;
+    }
+
+    .botao_video {
+        margin-left: 70px;
+        text-decoration: none;
+    }
+
+    .page2 {
+        background-color: white;
+        padding: 40px 80px;
+        margin: 40px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .page2 h3 {
+        color: #1a56ff;
+        font-weight: 300;
+        font-size: 22px;
+    }
+
+    .page2 h1 {
+        font-size: 60px;
+    }
+
+    .page2 p {
+        font-size: 16px;
+        max-width: 260px;
+    }
+
+    .functional {
+        display: flex;
+        flex-direction: column;
+        width: 30%;
+        margin-left: 60px;
+    }
+
+    .content {
+        margin-bottom: 50px;
+    }
+
+    .botaopage2 {
+        display: inline-block;
+    }
+
+    .line {
+        width: 1px;
+        height: 440px;
+        background-color: #c5c5c5;
+        align-self: center;
+    }
+
+    .services {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 20px;
+        font-size: 20px;
+        max-width: 700px;
+        flex-wrap: wrap;
+    }
+
+    .product {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 40px;
+    }
+
+    .product span {
+        margin-top: 30px;
+        line-height: 30px;
+    }
+
+    .circle {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background-color: #c5c5c5;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .circle:hover {
+        background-color: #1a56ff;
+    }
+
+    .circle:hover svg {
+        color: white;
+    }
+
+    .page3 .subtitle2 {
+        color: #1a56ff;
+        font-weight: 300;
+    }
+
+    .about {
+        display: flex;
+    }
+
+    .page3 {
+        display: flex;
+        justify-content: flex-end;
+        background-image: url(https://demo.phlox.pro/app-landing-2/wp-content/uploads/sites/212/2020/08/Phone.png);
+        background-repeat: no-repeat;
+        background-position: left;
+        background-size: 60%;
+        min-height: 100vh;
+        box-sizing: border-box;
+    }
+
+    .page3 h1 {
+        font-size: 48px;
+    }
+
+    .information2 {
+        margin-right: 30px;
+        margin-top: 100px;
+        width: 50%;
+    }
+</style>
+
+<body>
+    <div class="main">
+        <div class="cabecalho">
+            <div class="left">
+            </div>
+            <div class="logo">
+                <img src="https://demo.phlox.pro/app-landing-2/wp-content/uploads/sites/212/2020/08/Group-7964.png"
+                    alt="Logo Phlox">
+            </div>
+            <nav class="botoes">
+                <a href="#home" class="botao">Home</a>
+                <a href="#abour" class="botao">About</a>
+                <a href="#contact" class="botao">Contact</a>
+                <a href="#services" class="botao">Services</a>
+            </nav>
+        </div>
+        <div class="home">
+            <div class="information">
+                <h2 class="subtitle">We Are Proud Of The Works We’ve Done.</h2>
+                <h1 class="title">Does more then ever platform to achieve goal stages.</h1>
+                <p>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
+                    born and I will give you a complete account of the system.</p>
+                <div class="botoes_home">
+                    <a href="#get" class="primary">Get Started</a>
+                    <a href="https://youtu.be/BnnF5X-Vrn4" class="botao_video">Watch the Video</a>
+                </div>
+            </div>
+        </div>
+        <div class="page2">
+            <div class="functional">
+                <div class="content">
+                    <h3>Functional</h3>
+                    <h1>Expected Features.</h1>
+                    <p class="paragrafo2">Reduction in operating costs for the whole product team which creates</p>
+                </div>
+                <div class="botaopage2">
+                    <a href="#services" class="primary">View Services</a>
+                </div>
+            </div>
+
+            <div class="line">
+            </div>
+
+            <div class="services">
+                <div class="product">
+                    <div class="circle">
+                        <svg id="edit_1_" xmlns="http://www.w3.org/2000/svg" width="28.918" height="29.72"
+                            viewBox="0 0 28.918 29.72">
+                            <g>
+                                <g transform="translate(0)">
+                                    <path
+                                        d="M29.593,4.55a.717.717,0,0,0,.717-.717V1.569A1.57,1.57,0,0,0,28.742,0H13.567a.718.718,0,0,0-.507.21L7.117,6.153a.717.717,0,0,0-.21.507V28.151A1.571,1.571,0,0,0,8.476,29.72H28.742a1.57,1.57,0,0,0,1.568-1.569V17.2a.717.717,0,1,0-1.435,0V28.151a.134.134,0,0,1-.133.134H8.476a.134.134,0,0,1-.134-.134V7.377h4.374a1.57,1.57,0,0,0,1.568-1.568V1.435H28.742a.134.134,0,0,1,.133.134V3.832A.717.717,0,0,0,29.593,4.55ZM12.85,5.809a.134.134,0,0,1-.134.134H9.357L12.85,2.449Z"
+                                        transform="translate(-6.907)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                            <g transform="translate(4.893 4.274)">
+                                <g transform="translate(0)">
+                                    <path
+                                        d="M114.516,75.183l-.844-.844a2.43,2.43,0,0,0-3.433,0l-6.7,6.7H91.918a.717.717,0,1,0,0,1.435H102.1l-4.317,4.317H91.918a.717.717,0,0,0,0,1.435h4.434l-.012.012a.718.718,0,0,0-.184.315l-1.108,3.991H91.918a.717.717,0,1,0,0,1.435h3.676s.157-.018.18-.024L100.3,92.7a.717.717,0,0,0,.315-.184l13.9-13.9A2.43,2.43,0,0,0,114.516,75.183ZM96.625,92.23l.586-2.109,1.523,1.523Zm3.485-1.238-2.248-2.248,11.473-11.473,2.248,2.248ZM113.5,77.6l-.9.9-2.248-2.248.9-.9a.994.994,0,0,1,1.4,0l.844.844A.994.994,0,0,1,113.5,77.6Z"
+                                        transform="translate(-91.201 -73.63)" fill="currentColor"></path>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <span>Product <br> Management</span>
+                </div>
+                <div class="product">
+                    <div class="circle">
+                        <svg id="laptop_4_" xmlns="http://www.w3.org/2000/svg" width="39.041" height="26.156"
+                            viewBox="0 0 39.041 26.156">
+                            <g transform="translate(5.958 3.654)">
+                                <g transform="translate(0 0)">
+                                    <path
+                                        d="M104.42,132.411H78.975a.84.84,0,0,0-.84.84v12.69a.84.84,0,0,0,1.68,0v-11.85H103.58v11.85h0a.84.84,0,1,0,1.68,0v-12.69A.84.84,0,0,0,104.42,132.411Z"
+                                        transform="translate(-78.135 -132.411)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                            <g>
+                                <g transform="translate(0 0)">
+                                    <path
+                                        d="M38.285,104.674H36.737V87.029a2.543,2.543,0,0,0-2.54-2.54H4.844a2.543,2.543,0,0,0-2.54,2.54v17.645H.756A.756.756,0,0,0,0,105.43v1.484a3.735,3.735,0,0,0,3.731,3.731h31.58a3.735,3.735,0,0,0,3.731-3.731V105.43A.756.756,0,0,0,38.285,104.674ZM3.984,87.029a.86.86,0,0,1,.859-.859H34.2a.86.86,0,0,1,.859.859v17.645H23.68a.739.739,0,0,0-.164.013.756.756,0,0,0-.613.742,1.159,1.159,0,0,1-1.157,1.158H17.3a1.159,1.159,0,0,1-1.157-1.158.758.758,0,0,0-.774-.756H3.984Zm33.545,19.886h0a2.221,2.221,0,0,1-2.218,2.218H3.731a2.221,2.221,0,0,1-2.218-2.218v-.728H14.735A2.675,2.675,0,0,0,17.3,108.1h4.45a2.675,2.675,0,0,0,2.561-1.913H37.529v.728Z"
+                                        transform="translate(0 -84.489)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                            <g transform="translate(14.047 8.292)">
+                                <g transform="translate(0 0)">
+                                    <path
+                                        d="M190.941,193.478a.84.84,0,0,0-1.188,0l-5.284,5.284a.84.84,0,0,0,1.188,1.188l5.284-5.284A.84.84,0,0,0,190.941,193.478Z"
+                                        transform="translate(-184.223 -193.232)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                            <g transform="translate(20.358 11.354)">
+                                <g transform="translate(0 0)">
+                                    <path
+                                        d="M270.528,233.638a.84.84,0,0,0-1.188,0l-2.1,2.105a.84.84,0,1,0,1.188,1.188l2.105-2.105A.84.84,0,0,0,270.528,233.638Z"
+                                        transform="translate(-266.989 -233.392)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <span>Web & Mobile <br> Development</span>
+                </div>
+                <div class="product">
+                    <div class="circle">
+                        <svg id="edit_1_" xmlns="http://www.w3.org/2000/svg" width="28.918" height="29.72"
+                            viewBox="0 0 28.918 29.72">
+                            <g>
+                                <g transform="translate(0)">
+                                    <path
+                                        d="M29.593,4.55a.717.717,0,0,0,.717-.717V1.569A1.57,1.57,0,0,0,28.742,0H13.567a.718.718,0,0,0-.507.21L7.117,6.153a.717.717,0,0,0-.21.507V28.151A1.571,1.571,0,0,0,8.476,29.72H28.742a1.57,1.57,0,0,0,1.568-1.569V17.2a.717.717,0,1,0-1.435,0V28.151a.134.134,0,0,1-.133.134H8.476a.134.134,0,0,1-.134-.134V7.377h4.374a1.57,1.57,0,0,0,1.568-1.568V1.435H28.742a.134.134,0,0,1,.133.134V3.832A.717.717,0,0,0,29.593,4.55ZM12.85,5.809a.134.134,0,0,1-.134.134H9.357L12.85,2.449Z"
+                                        transform="translate(-6.907)" fill="currentColor"></path>
+                                </g>
+                            </g>
+                            <g transform="translate(4.893 4.274)">
+                                <g transform="translate(0)">
+                                    <path
+                                        d="M114.516,75.183l-.844-.844a2.43,2.43,0,0,0-3.433,0l-6.7,6.7H91.918a.717.717,0,1,0,0,1.435H102.1l-4.317,4.317H91.918a.717.717,0,0,0,0,1.435h4.434l-.012.012a.718.718,0,0,0-.184.315l-1.108,3.991H91.918a.717.717,0,1,0,0,1.435h3.676s.157-.018.18-.024L100.3,92.7a.717.717,0,0,0,.315-.184l13.9-13.9A2.43,2.43,0,0,0,114.516,75.183ZM96.625,92.23l.586-2.109,1.523,1.523Zm3.485-1.238-2.248-2.248,11.473-11.473,2.248,2.248ZM113.5,77.6l-.9.9-2.248-2.248.9-.9a.994.994,0,0,1,1.4,0l.844.844A.994.994,0,0,1,113.5,77.6Z"
+                                        transform="translate(-91.201 -73.63)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <span>Customer <br> Support</span>
+                </div>
+                <div class="product">
+                    <div class="circle">
+                        <svg id="bell_1_" xmlns="http://www.w3.org/2000/svg" width="27.937" height="38.526"
+                            viewBox="0 0 27.937 38.526">
+                            <g>
+                                <g>
+                                    <path
+                                        d="M98.045,31.238,96.166,27.71V19A11.852,11.852,0,0,0,87.617,7.632V3.283a3.283,3.283,0,1,0-6.566,0V7.632A11.853,11.853,0,0,0,72.5,19V27.71l-1.879,3.527A2.171,2.171,0,0,0,72.54,34.43H80a4.34,4.34,0,0,0,8.666,0h7.461a2.171,2.171,0,0,0,1.916-3.193ZM82.788,3.283a1.546,1.546,0,1,1,3.092,0V7.269a11.883,11.883,0,0,0-3.092,0ZM74.24,19a10.094,10.094,0,1,1,20.188,0v7.992H74.24Zm10.094,17.79a2.606,2.606,0,0,1-2.591-2.359h5.182A2.607,2.607,0,0,1,84.334,36.789ZM96.5,32.482a.427.427,0,0,1-.372.211H72.54a.434.434,0,0,1-.383-.639l1.772-3.326H94.74l1.772,3.326A.428.428,0,0,1,96.5,32.482Z"
+                                        transform="translate(-70.366)" fill="currentColor"></path>
+                                </g>
+                            </g>
+                            <g transform="translate(6.19 11.22)">
+                                <g>
+                                    <path
+                                        d="M160.4,149.113a7.788,7.788,0,0,0-7.779,7.779.869.869,0,0,0,1.737,0,6.049,6.049,0,0,1,6.042-6.042.869.869,0,0,0,0-1.737Z"
+                                        transform="translate(-152.622 -149.113)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <span>Marketing & <br> Comunication</span>
+                </div>
+
+                <div class="product">
+                    <div class="circle">
+                        <svg id="layers" xmlns="http://www.w3.org/2000/svg" width="35.141" height="31.271"
+                            viewBox="0 0 35.141 31.271">
+                            <g>
+                                <path
+                                    d="M35.141,43.829a1.939,1.939,0,0,0-1.077-1.743l-2.616-1.308,2.616-1.308h0a1.949,1.949,0,0,0,0-3.486L19.292,28.6a3.872,3.872,0,0,0-3.444,0L1.077,35.983a1.949,1.949,0,0,0,0,3.486l2.616,1.308L1.077,42.086a1.949,1.949,0,0,0,0,3.486L3.694,46.88,1.077,48.188a1.949,1.949,0,0,0,0,3.486L15.848,59.06a3.873,3.873,0,0,0,3.444,0l14.771-7.386a1.949,1.949,0,0,0,0-3.486L31.447,46.88l2.617-1.308A1.939,1.939,0,0,0,35.141,43.829ZM1.8,38.024a.333.333,0,0,1,0-.6L16.57,30.043a2.249,2.249,0,0,1,2,0l14.77,7.385a.333.333,0,0,1,0,.6L18.57,45.409a2.248,2.248,0,0,1-2,0ZM33.341,49.633a.333.333,0,0,1,0,.6L18.57,57.615a2.248,2.248,0,0,1-2,0L1.8,50.23a.333.333,0,0,1,0-.6l3.7-1.85,10.348,5.174a3.872,3.872,0,0,0,3.444,0l10.348-5.174Zm0-5.506L18.57,51.512a2.248,2.248,0,0,1-2,0L1.8,44.127a.333.333,0,0,1,0-.6l3.7-1.85,10.348,5.174a3.872,3.872,0,0,0,3.444,0L29.641,41.68l3.7,1.85a.333.333,0,0,1,0,.6Z"
+                                    transform="translate(0 -28.193)" fill="currentColor"></path>
+                            </g>
+                        </svg>
+                    </div>
+                    <span>Business <br> Development</span>
+                </div>
+
+                <div class="product">
+                    <div class="circle">
+                        <svg id="edit_1_" xmlns="http://www.w3.org/2000/svg" width="28.918" height="29.72"
+                            viewBox="0 0 28.918 29.72">
+                            <g>
+                                <g transform="translate(0)">
+                                    <path
+                                        d="M29.593,4.55a.717.717,0,0,0,.717-.717V1.569A1.57,1.57,0,0,0,28.742,0H13.567a.718.718,0,0,0-.507.21L7.117,6.153a.717.717,0,0,0-.21.507V28.151A1.571,1.571,0,0,0,8.476,29.72H28.742a1.57,1.57,0,0,0,1.568-1.569V17.2a.717.717,0,1,0-1.435,0V28.151a.134.134,0,0,1-.133.134H8.476a.134.134,0,0,1-.134-.134V7.377h4.374a1.57,1.57,0,0,0,1.568-1.568V1.435H28.742a.134.134,0,0,1,.133.134V3.832A.717.717,0,0,0,29.593,4.55ZM12.85,5.809a.134.134,0,0,1-.134.134H9.357L12.85,2.449Z"
+                                        transform="translate(-6.907)" fill="currentColor"></path>
+                                </g>
+                            </g>
+                            <g transform="translate(4.893 4.274)">
+                                <g transform="translate(0)">
+                                    <path
+                                        d="M114.516,75.183l-.844-.844a2.43,2.43,0,0,0-3.433,0l-6.7,6.7H91.918a.717.717,0,1,0,0,1.435H102.1l-4.317,4.317H91.918a.717.717,0,0,0,0,1.435h4.434l-.012.012a.718.718,0,0,0-.184.315l-1.108,3.991H91.918a.717.717,0,1,0,0,1.435h3.676s.157-.018.18-.024L100.3,92.7a.717.717,0,0,0,.315-.184l13.9-13.9A2.43,2.43,0,0,0,114.516,75.183ZM96.625,92.23l.586-2.109,1.523,1.523Zm3.485-1.238-2.248-2.248,11.473-11.473,2.248,2.248ZM113.5,77.6l-.9.9-2.248-2.248.9-.9a.994.994,0,0,1,1.4,0l.844.844A.994.994,0,0,1,113.5,77.6Z"
+                                        transform="translate(-91.201 -73.63)" fill="currentColor">
+                                    </path>
+                                </g>
+                            </g>
+                        </svg>
+                    </div>
+                    <span>Design <br> Development</span>
+                </div>
+
+            </div>
+        </div>
+        <div class="page3">
+            <div class="information2">
+                <h2 class="subtitle2">About our company Group</h2>
+                <h1 class="title2">Innovative buildings with new materials</h1>
+                <p>But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was
+                    born and I will give you a complete account of the system.</p>
+                <div class="about">
+                    <div>
+                        <div class="circle">
+                            <svg id="bell_1_" xmlns="http://www.w3.org/2000/svg" width="27.937" height="38.526"
+                                viewBox="0 0 27.937 38.526">
+                                <g>
+                                    <g>
+                                        <path
+                                            d="M98.045,31.238,96.166,27.71V19A11.852,11.852,0,0,0,87.617,7.632V3.283a3.283,3.283,0,1,0-6.566,0V7.632A11.853,11.853,0,0,0,72.5,19V27.71l-1.879,3.527A2.171,2.171,0,0,0,72.54,34.43H80a4.34,4.34,0,0,0,8.666,0h7.461a2.171,2.171,0,0,0,1.916-3.193ZM82.788,3.283a1.546,1.546,0,1,1,3.092,0V7.269a11.883,11.883,0,0,0-3.092,0ZM74.24,19a10.094,10.094,0,1,1,20.188,0v7.992H74.24Zm10.094,17.79a2.606,2.606,0,0,1-2.591-2.359h5.182A2.607,2.607,0,0,1,84.334,36.789ZM96.5,32.482a.427.427,0,0,1-.372.211H72.54a.434.434,0,0,1-.383-.639l1.772-3.326H94.74l1.772,3.326A.428.428,0,0,1,96.5,32.482Z"
+                                            transform="translate(-70.366)" fill="currentColor"></path>
+                                    </g>
+                                </g>
+                                <g transform="translate(6.19 11.22)">
+                                    <g>
+                                        <path
+                                            d="M160.4,149.113a7.788,7.788,0,0,0-7.779,7.779.869.869,0,0,0,1.737,0,6.049,6.049,0,0,1,6.042-6.042.869.869,0,0,0,0-1.737Z"
+                                            transform="translate(-152.622 -149.113)" fill="currentColor">
+                                        </path>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <h4>Minimal Design</h4>
+                        <p>There are many variations passages Ipsum available, but the majority.</p>
+                    </div>
+                    <div>
+                        <div class="circle">
+                            <svg id="laptop_4_" xmlns="http://www.w3.org/2000/svg" width="39.041" height="26.156"
+                                viewBox="0 0 39.041 26.156">
+                                <g transform="translate(5.958 3.654)">
+                                    <g transform="translate(0 0)">
+                                        <path
+                                            d="M104.42,132.411H78.975a.84.84,0,0,0-.84.84v12.69a.84.84,0,0,0,1.68,0v-11.85H103.58v11.85h0a.84.84,0,1,0,1.68,0v-12.69A.84.84,0,0,0,104.42,132.411Z"
+                                            transform="translate(-78.135 -132.411)" fill="currentColor">
+                                        </path>
+                                    </g>
+                                </g>
+                                <g>
+                                    <g transform="translate(0 0)">
+                                        <path
+                                            d="M38.285,104.674H36.737V87.029a2.543,2.543,0,0,0-2.54-2.54H4.844a2.543,2.543,0,0,0-2.54,2.54v17.645H.756A.756.756,0,0,0,0,105.43v1.484a3.735,3.735,0,0,0,3.731,3.731h31.58a3.735,3.735,0,0,0,3.731-3.731V105.43A.756.756,0,0,0,38.285,104.674ZM3.984,87.029a.86.86,0,0,1,.859-.859H34.2a.86.86,0,0,1,.859.859v17.645H23.68a.739.739,0,0,0-.164.013.756.756,0,0,0-.613.742,1.159,1.159,0,0,1-1.157,1.158H17.3a1.159,1.159,0,0,1-1.157-1.158.758.758,0,0,0-.774-.756H3.984Zm33.545,19.886h0a2.221,2.221,0,0,1-2.218,2.218H3.731a2.221,2.221,0,0,1-2.218-2.218v-.728H14.735A2.675,2.675,0,0,0,17.3,108.1h4.45a2.675,2.675,0,0,0,2.561-1.913H37.529v.728Z"
+                                            transform="translate(0 -84.489)" fill="currentColor"></path>
+                                    </g>
+                                </g>
+                                <g transform="translate(14.047 8.292)">
+                                    <g transform="translate(0 0)">
+                                        <path
+                                            d="M190.941,193.478a.84.84,0,0,0-1.188,0l-5.284,5.284a.84.84,0,0,0,1.188,1.188l5.284-5.284A.84.84,0,0,0,190.941,193.478Z"
+                                            transform="translate(-184.223 -193.232)" fill="currentColor">
+                                        </path>
+                                    </g>
+                                </g>
+                                <g transform="translate(20.358 11.354)">
+                                    <g transform="translate(0 0)">
+                                        <path
+                                            d="M270.528,233.638a.84.84,0,0,0-1.188,0l-2.1,2.105a.84.84,0,1,0,1.188,1.188l2.105-2.105A.84.84,0,0,0,270.528,233.638Z"
+                                            transform="translate(-266.989 -233.392)" fill="currentColor">
+                                        </path>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+
+                        <h4>Best Material</h4>
+                        <p>There are many variations passages Ipsum available, but the majority.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="page4">
+                <div class="information3">
+                    <h2 class="subtitle3"></h2>
+                    <h1 class="title3"></h1>
+                    <p></p>
+
+                </div>
+
+
+            </div>
+</body>
+
+</html>
